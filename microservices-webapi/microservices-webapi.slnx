@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../OrdersService/OrdersService.csproj" Id="88ac133a-86b8-4fe8-82ac-3aa10e4921da" />
+  <Project Path="../ProductsService/ProductsService.csproj" Id="d9877314-f40a-4414-b78c-e783892e0467" />
+  <Project Path="Microservices_ApiGateway.csproj" />
+</Solution>
